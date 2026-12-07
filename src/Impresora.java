@@ -1,4 +1,5 @@
 public class Impresora {
+    //Creamos los metodos que nos piden
     public void imprimir (int numero){
         System.out.println("Entero: " + numero);
     };
